@@ -92,20 +92,31 @@ img {
 
 /* Hero */
 .hero {
-  background: #f2efe9;
-  padding: 120px 40px;
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  padding: 40px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1600");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 600px;
 }
 
 .hero-content h1 {
-  font-size: 48px;
-  margin-bottom: 20px;
+  color: #fff;
 }
 
 .hero-content p {
-  font-size: 16px;
-  color: #555;
-  margin-bottom: 30px;
+  color: #f0f0f0;
 }
 
 .btn-primary {
